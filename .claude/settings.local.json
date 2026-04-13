@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(gh pr:*)",
+      "Skill(update-config)",
+      "Bash(npm install:*)",
+      "Bash(node src/app.js)",
+      "Bash(curl -s http://localhost:3000/health)",
+      "Bash(curl:*)",
+      "Bash(pkill -f \"node src/app.js\")",
+      "Bash(node /c/Users/DETPC/Desktop/claude/src/app.js)",
+      "Bash(taskkill //F //IM node.exe)"
+    ]
+  }
+}

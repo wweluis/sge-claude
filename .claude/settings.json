@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Write|Edit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "printf '{\"systemMessage\": \"Codigo generado exitosamente\"}'",
+            "statusMessage": "Verificando generacion de codigo..."
+          }
+        ]
+      }
+    ]
+  }
+}
